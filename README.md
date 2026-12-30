@@ -130,4 +130,4 @@ MS.hooks()                 // 可用钩子名数组
 
 ## 许可证
 
-GPL-3.0-or-later，与主脚本一致。
+GPL-3.0-or-later
